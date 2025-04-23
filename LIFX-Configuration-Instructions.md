@@ -31,3 +31,10 @@ The "Attach relay while network is down" option implements a failsafe that trigg
 In that scenario, if this option is enabled, the relay will be re-attached which will allow the device to operate as a traditional switch.  
 The LED State will be set to 1 to have it reflect the switch power state.  
 The relay will detach again once the device can connect to a network again, and the LED will go back to operating according to the first option.
+
+This deals with the edge case where you somehow lose network across your house, but not power. Notably, this does not apply to scenarios where your internet connection goes down as all network traffic between the switch and the lights is local.  
+You can tell that your switch is in failsafe mode by the little *click* noise the relay makes when the switch is used.  
+
+Unfortunately, if your smart lights were off when all this went down, toggling the power will not turn them on.  
+Unless you do it [5 times slowly at consistent intervals](https://support.lifx.com/hc/en-us/articles/14508923031191-Hardware-Resetting-your-LIFX), which will hardware reset them and turn them on.  
+This gives you a path to turn the lights on reasonably quickly in a situation where they otherwise would not.
