@@ -21,6 +21,13 @@ See the Tasmota documentation on [Rule Trigger](https://tasmota.github.io/docs/R
 
 ## Options
 
-*[Not Implemented]*
-- Control of switch LED/backlight behavior.
-- Failsafe mode to reattach relay to switch when network is down, enabling basic power control over lights.
+The "Associate LED" option will toggle the device LED to match the state of the LIFX lights.  
+This works best when the LED on your device is a backlight on your switch or button.
+
+The "Detach relay" option will attempt to detach the relay from your switch or button.  
+It must be enabled for the third option to be active.
+
+The "Attach relay while network is down" option implements a failsafe that triggers when the switch can no longer pilot the LIFX lights over a network.  
+In that scenario, if this option is enabled, the relay will be re-attached which will allow the device to operate as a traditional switch.  
+The LED State will be set to 1 to have it reflect the switch power state.  
+The relay will detach again once the device can connect to a network again, and the LED will go back to operating according to the first option.
