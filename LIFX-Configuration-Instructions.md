@@ -9,7 +9,8 @@ Select the set of lights you want to control from your device.
 ## Test your selection
 
 The "Lights Off" and "Full Brightness" buttons will send commands to the devices you selected.
-*NOTE:* This may not match the list of devices you previously saved. This allows for quick testing of your lights and making sure you're targeting the right ones.
+
+*NOTE:* This needs not match a set of previously saved devices. This allows for quick testing of your lights and making sure you're targeting the right ones.  
 If you see them turning off and on correctly, you can move on to the next section.
 
 ## Triggers
